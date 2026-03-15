@@ -18,7 +18,7 @@ A comprehensive, senior-level publishing tool for SideFX Houdini built with Pyth
 * **Database:** SQLite3
 
 ## 🎥 Demonstration
-*(Upload your demo.mp4 or a GIF here!)*
+*(https://youtu.be/JxyrgPxykX8)*
 
 ## ⚙️ Installation
 1. Clone this repository to your local machine.
