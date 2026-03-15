@@ -1,0 +1,13 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Studio generated data and databases
+*.db
+pipeline_tracking.db
+studio_config.json
+
+# Ignore Houdini temp files
+*.hip
+*.hipnc
+*.picnc
